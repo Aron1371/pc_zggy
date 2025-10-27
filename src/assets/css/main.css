@@ -1,0 +1,123 @@
+@charset "utf-8";
+
+/* submain_news */
+#subMain_news {
+    margin: 0 -0.7%;
+}
+
+#subMain_news ul {}
+
+#subMain_news ul li {
+    width: 31.61%;
+    display: inline-block;
+    margin: 0 0.7% 3%;
+}
+
+#subMain_news ul li a {
+    display: block;
+    overflow: hidden;
+    border-bottom: 1px solid #ddd;
+}
+
+#subMain_news ul li a div.img {
+    height: 260px;
+    overflow: hidden;
+}
+
+#subMain_news ul li a div.img img {
+    height: 100%;
+}
+
+#subMain_news ul li a div.txt {
+    padding: 8%;
+    position: relative;
+}
+
+#subMain_news ul li a div.txt::after {
+    display: none;
+    content: '';
+    width: 195px;
+    height: 178px;
+    top: 60px;
+    right: -40px;
+    position: absolute;
+    background: url("../images/news_titbg.png") no-repeat 0 0;
+}
+
+#subMain_news ul li a div.txt .tit {
+    font-size: 20px;
+    line-height: 1.5;
+    font-weight: 500;
+    margin-bottom: 30px;
+    overflow: hidden;
+    display: -webkit-box;
+    text-overflow: ellipsis;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    height: 60px;
+}
+
+#subMain_news ul li a div.txt .date {
+    font-size: 16px;
+    color: #626e77;
+}
+
+#subMain_news ul li a div.txt .date i {
+    font-size: 18px;
+    vertical-align: -1px;
+    margin-right: 5px;
+}
+
+#subMain_news ul li a:hover {
+    box-shadow: 0 0 40px 0 #cdcdcd;
+    border-bottom: 1px solid #ff2400;
+}
+
+#subMain_news ul li a:hover .txt::after {
+    display: block
+}
+
+#container .page-list {
+    text-align: center;
+}
+
+#container .page-list .p_pages {
+    padding: 20px 0;
+    display: block;
+    border: none !important;
+}
+
+#container .page-list .p_pages span {
+    font-size: 13px;
+    display: inline-block;
+    margin: 0 5px;
+    padding: 10px 15px;
+    line-height: 1;
+    border: 1px solid #dddddd;
+}
+
+#container .page-list .p_pages span a {
+    font-size: 15px;
+}
+
+#container .page-list .p_pages span.p_prev_d {}
+
+#container .page-list .p_pages span.p_prev_d a {}
+
+#container .page-list .p_pages span.p_next {}
+
+#container .page-list .p_pages span.p_next a {}
+
+#container .page-list .p_pages span.p_first_d,
+#subMain_news .page-list .p_pages span.p_last {
+    border-color: #FFF;
+}
+
+#container .page-list .p_pages span.p_first_d a,
+#subMain_news .page-list .p_pages span.p_last a {}
+
+#container .page-list .p_pages span.p_no_d {
+    color: #FFF;
+    border-color: #ff2400;
+    background: #ff2400;
+}

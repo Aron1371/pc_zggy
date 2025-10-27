@@ -1,0 +1,41 @@
+/* Header和Footer首页专用样式 - 只在#/index路由下生效 */
+
+#header-wrap {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	width: 100%;
+}
+
+#mainNav-wrap,
+#menu-wrap,
+#mainNav-wrap.over::before,
+#mainNav-wrap.over #menu-wrap::before,
+#mainNav-wrap.over {
+	background: none;
+}
+
+#mainNav .level1_list a {
+	color: rgb(255, 255, 255);
+}
+
+.fixed-nav #mainNav .level1_list a {
+	color: #000;
+}
+
+.fixed-nav #mainNav-wrap,
+.fixed-nav #menu-wrap,
+.fixed-nav #mainNav-wrap.over::before,
+.fixed-nav #mainNav-wrap.over #menu-wrap::before,
+.fixed-nav #mainNav-wrap.over {
+	background: #fff;
+}
+
+#header .srvcUtil i,
+#mainNav .depth2-wrap .depth1-tit strong {
+	color: rgb(255, 255, 255);
+}
+
+.fixed-nav #mainNav .depth2-wrap .depth1-tit strong {
+	color: #000;
+}
